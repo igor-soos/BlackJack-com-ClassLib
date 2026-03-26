@@ -1,9 +1,0 @@
-<Solution>
-  <Folder Name="/Itens de Solução/">
-    <File Path=".gitignore" />
-  </Folder>
-  <Folder Name="/JogosDeCartas.BlackJack/">
-    <Project Path="JogosDeCartas.BlackJack/JogosDeCartas.Blackjack.csproj" />
-  </Folder>
-  <Project Path="JogosDeCartas.Core/JogosDeCartas.Core.csproj" />
-</Solution>
